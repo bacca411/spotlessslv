@@ -1,0 +1,235 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Spotless Services | Restaurant & Office Cleaning</title>
+    <meta
+      name="description"
+      content="Reliable restaurant & office cleaning. Recurring or one-time deep cleans. Free estimates. Call or text for a quote."
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+
+  <body>
+    <header class="site-header">
+      <div class="container header-row">
+        <a class="brand" href="#">
+          <span class="brand-mark">🧼</span>
+          <span class="brand-name">Spotless Services</span>
+        </a>
+
+        <nav class="nav">
+          <a href="#services">Services</a>
+          <a href="#about">Why Us</a>
+          <a href="#reviews">Reviews</a>
+          <a class="btn btn-sm" href="#contact">Get a Quote</a>
+        </nav>
+      </div>
+    </header>
+
+    <main>
+      <!-- HERO -->
+      <section class="hero">
+        <div class="container hero-grid">
+          <div>
+            <p class="kicker">Restaurant & Office Cleaning</p>
+            <h1>Reliable cleaning that shows up on time and gets it done right.</h1>
+            <p class="lead">
+              One-time deep cleans, move-in/move-out, and recurring service. Transparent pricing and
+              easy scheduling.
+            </p>
+
+            <div class="hero-actions">
+              <a class="btn" href="#contact">Request a Free Quote</a>
+              <a class="btn btn-ghost" href="tel:+17022180058">Call: (702)-218-0058</a>
+            </div>
+
+            <ul class="trust-badges">
+              <li>✅ Insured & Professional</li>
+              <li>✅ Friendly, Background-Checked Team</li>
+              <li>✅ Satisfaction Focused</li>
+            </ul>
+          </div>
+
+          <div class="hero-card">
+            <h2>Quick Quote</h2>
+            <p class="muted">Send details and we’ll reply fast.</p>
+
+            <!-- Now wired to PHP handler -->
+            <form id="quoteForm" action="send.php" method="POST">
+              <!-- Honeypot (spam bots fill this; humans won't) -->
+              <input
+                type="text"
+                name="website"
+                autocomplete="off"
+                tabindex="-1"
+                style="position:absolute;left:-9999px;height:0;width:0;opacity:0;"
+              />
+
+              <label>
+                Name
+                <input name="name" required placeholder="Your name" />
+              </label>
+
+              <label>
+                Phone or Email
+                <input name="contact" required placeholder="you@email.com or (555) 555-5555" />
+              </label>
+
+              <label>
+                Service
+                <select name="service" required>
+                  <option value="">Select one…</option>
+                  <option>Recurring Cleaning</option>
+                  <option>Deep Clean</option>
+                  <option>Move-In / Move-Out</option>
+                  <option>Office / Commercial</option>
+                </select>
+              </label>
+
+              <label>
+                Notes
+                <textarea
+                  name="notes"
+                  rows="4"
+                  placeholder="Size of home/office, bedrooms, pets, timing…"
+                ></textarea>
+              </label>
+
+              <button class="btn btn-block" type="submit">Send Request</button>
+              <p class="fineprint">
+                Prefer texting? <a href="sms:+17022180058">Text us</a>.
+              </p>
+            </form>
+          </div>
+        </div>
+      </section>
+
+      <!-- SERVICES -->
+      <section id="services" class="section">
+        <div class="container">
+          <h2>Services</h2>
+          <p class="subhead">Pick what you need — we’ll tailor the clean.</p>
+
+          <div class="grid-3">
+            <article class="card">
+              <h3>Recurring Cleaning</h3>
+              <p>Weekly, biweekly, or monthly maintenance cleaning for homes</p>
+              <ul>
+                <li>Kitchens & bathrooms</li>
+                <li>Floors & dusting</li>
+                <li>Trash + tidy</li>
+              </ul>
+            </article>
+
+            <article class="card">
+              <h3>Deep Clean</h3>
+              <p>For resets, special occasions, or when it’s been a while.</p>
+              <ul>
+                <li>Detail surfaces</li>
+                <li>Baseboards & build-up</li>
+                <li>High-touch areas</li>
+              </ul>
+            </article>
+
+            <article class="card">
+              <h3>Professional Floor and Carpet Care</h3>
+              <p>Make your floors shine like new..</p>
+              <ul>
+                <li>Natural stone</li>
+                <li>Tile and grout cleaning</li>
+                <li>Spot check + finsh</li>
+              </ul>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- ABOUT / WHY US -->
+      <section id="about" class="section section-alt">
+        <div class="container two-col">
+          <div>
+            <h2>Why choose us</h2>
+            <p class="subhead">No drama. Just consistent, professional cleaning.</p>
+            <ul class="bullets">
+              <li><strong>Reliable scheduling:</strong> show up when we say we will.</li>
+              <li><strong>Clear communication:</strong> you’ll know what’s included.</li>
+              <li><strong>Quality checks:</strong> we fix issues fast.</li>
+            </ul>
+
+            <div class="pill-row">
+              <span class="pill">Resaurant</span>
+              <span class="pill">Commercial</span>
+              <span class="pill">Insured</span>
+              <span class="pill">Locally Owned</span>
+            </div>
+          </div>
+
+          <div class="callout">
+            <h3>Service Area</h3>
+            <p class="muted">Clark County</p>
+            <p><strong>Serving:</strong> Las Vegas • Henderson • Summerlin</p>
+
+            <h3>Hours</h3>
+            <p><strong>Mon–Sat:</strong> 8am–6pm</p>
+            <p><strong>Sun:</strong> By appointment</p>
+          </div>
+        </div>
+      </section>
+
+      <!-- REVIEWS -->
+      <section id="reviews" class="section">
+        <div class="container">
+          <h2>Reviews</h2>
+          <p class="subhead">Reviews from our satisfied customers</p>
+
+          <div class="grid-3">
+            <figure class="card quote">
+              <blockquote>“On time, super thorough, and the kitchen looked brand new.”</blockquote>
+              <figcaption>— Sarah M.</figcaption>
+            </figure>
+            <figure class="card quote">
+              <blockquote>“Move-out clean passed inspection. Worth every dollar.”</blockquote>
+              <figcaption>— James R.</figcaption>
+            </figure>
+            <figure class="card quote">
+              <blockquote>“Easy scheduling and great communication. Will rebook.”</blockquote>
+              <figcaption>— Priya K.</figcaption>
+            </figure>
+          </div>
+        </div>
+      </section>
+
+      <!-- CONTACT -->
+      <section id="contact" class="section section-alt">
+        <div class="container contact">
+          <div>
+            <h2>Get a quote</h2>
+            <p class="subhead">Fast response. No pressure.</p>
+
+            <div class="contact-box">
+              <p><strong>Phone:</strong> <a href="tel:+17022180058">(702)-218-0058</a></p>
+              <p><strong>Email:</strong> <a href="mailto:info@spotlessslv.com">info@spotlessslv.com</a></p>
+              <p><strong>Service Area:</strong> Las Vegas, Henderson, North Las Vegas</p>
+            </div>
+
+            <p class="fineprint"></p>
+          </div>
+
+          
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-row">
+        <p>© <span id="year"></span> Spotless Services. All rights reserved.</p>
+      </div>
+    </footer>
+
+    <script>
+      document.getElementById("year").textContent = new Date().getFullYear();
+    </script>
+  </body>
+</html>
